@@ -16,5 +16,4 @@ Open `index.html` in your browser.
 ## Future Improvements
 
 - Add strength indicator
-- Add dark mode
 - Save password history locally
